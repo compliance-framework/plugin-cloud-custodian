@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.3](https://github.com/compliance-framework/plugin-cloud-custodian/compare/v0.3.2...v0.3.3) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** bump agent to v0.9.7 ([#57](https://github.com/compliance-framework/plugin-cloud-custodian/issues/57)) ([2d43038](https://github.com/compliance-framework/plugin-cloud-custodian/commit/2d43038be5ea7af9b16d3efbbb404f8c836ae165))
+* **deps:** update security fixes (gomod) [security] ([#55](https://github.com/compliance-framework/plugin-cloud-custodian/issues/55)) ([a1d481e](https://github.com/compliance-framework/plugin-cloud-custodian/commit/a1d481efacd1fef65527a152cc3d4430fca5895a))
+
 ## [0.3.2](https://github.com/compliance-framework/plugin-cloud-custodian/compare/v0.3.1...v0.3.2) (2026-11-02)
 
 
