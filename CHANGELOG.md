@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.4](https://github.com/compliance-framework/plugin-cloud-custodian/compare/v0.3.3...v0.3.4) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update security fixes (gomod) [security] ([#59](https://github.com/compliance-framework/plugin-cloud-custodian/issues/59)) ([cedf128](https://github.com/compliance-framework/plugin-cloud-custodian/commit/cedf128a2f46738fa2ce4eb24f6f42da59b2662b))
+
 ## [0.3.3](https://github.com/compliance-framework/plugin-cloud-custodian/compare/v0.3.2...v0.3.3) (2026-12-02)
 
 
